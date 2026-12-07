@@ -16,7 +16,7 @@
 - 🏢 Director & Designated Partner at **[Prakhush Technologies LLP](https://prakhushtechnologies.com)**, Bangalore — 100+ projects delivered across SAP, Salesforce, Oracle, Microsoft 365 and AI
 - 🤖 Designing **AI solutions**: agentic AI, RAG pipelines, voice agents, SAP Joule, Copilot, Vertex AI
 - 🧩 **SAP expert**: PS, BRIM, DRC, CS/SM, FI/CO, SD, MM, S/4HANA, BTP, CPI
-- 🎥 Teaching SAP & AI to ~10k followers on YouTube | ✍️ Writing at [tiwarierp.com](https://tiwarierp.com) & [tiwaripedia.com](https://tiwaripedia.com)
+- 🎥 Teaching SAP & AI to ~10k followers on YouTube | ✍️ Writing at [tiwaripedia.com](https://tiwaripedia.com)
 - 💬 Ask me about **AI architecture, SAP + AI integration, building SaaS products**
 - 🤝 Open to **contract roles, collaborations and open-source contributions**
 
@@ -56,7 +56,6 @@
 ### 🤝 Connect with me
 <p align="left">
   <a href="https://prakhushtechnologies.com"><img src="https://img.shields.io/badge/Prakhush%20Technologies-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://tiwarierp.com"><img src="https://img.shields.io/badge/tiwarierp.com-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a>
   <a href="https://tiwaripedia.com"><img src="https://img.shields.io/badge/Tiwaripedia-FF5722?style=for-the-badge&logo=wikipedia&logoColor=white" /></a>
 </p>
 
